@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><defs>
+<linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0374c"/><stop offset="1" stop-color="#a5122c"/></linearGradient>
+<linearGradient id="n" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c58c0"/><stop offset="1" stop-color="#122a70"/></linearGradient>
+</defs><clipPath id="c"><rect width="1024" height="1024" rx="236"/></clipPath><g clip-path="url(#c)"><rect width="1024" height="1024" fill="url(#b)"/>
+<!-- a speech bubble: this app is about talking with the officer -->
+<path d="M322 164H702C806 164 882 240 882 344V584C882 688 806 764 702 764H476C430 830 366 876 286 896C314 852 326 808 322 764C218 764 142 688 142 584V344C142 240 218 164 322 164Z" fill="#fff"/>
+<g transform="translate(75 58) scale(8.4)">
+<path d="M67 33C61 22 47 18 35 24c-6 3-11 8-14 14l9-2c-5 6-8 12-9 20l8-5c-3 7-4 14-2 22l7-7c0 7 1 12 4 18 10-1 20-5 27-12-4-8-4-15 1-21z" fill="url(#n)" transform="translate(6 5.500) scale(.88)"/>
+<path d="M66 32c10-1 18 5 18 16 0 4-1 7-3 10-2-5-6-7-15-7-5-6-5-13 0-19z" fill="#f2a92c" transform="translate(6 5.500) scale(.88)"/>
+<path d="M64 44c7-1 13 0 18 4" stroke="#a86a08" stroke-width="2.2" stroke-linecap="round" fill="none" transform="translate(6 5.500) scale(.88)"/>
+<g transform="translate(6 5.500) scale(.88)"><circle cx="53.5" cy="38.500" r="5.2" fill="#fff"/><circle cx="55" cy="38.500" r="2.600" fill="#122a70"/><path d="M46 30.500c4-2.200 9-2.200 13 .2" stroke="#fff" stroke-width="2.200" stroke-linecap="round" fill="none"/></g>
+</g></g></svg>
